@@ -1,0 +1,20 @@
+FREC_EXPORT/0.9
+project=quiet-channels
+route=river-bend
+recorded_date=2026-08-15
+clock=local
+export_state=pending_format_review
+
+seq|time|channel|tag|value|operator_note
+001|07:50:00|route|start|B|entry at observation point
+002|07:54:12|mark|distant_group|1|species pending
+003|08:03:09|mark|low_flight|1|no photograph
+004|08:17:24|image|file|tern.jpg|link to river-notes.txt
+005|08:24:08|mark|direction_change|1|partly obscured
+006|08:29:17|mark|repeat_flight|1|identity pending
+007|08:41:02|image|quality_check|opened|check on large display
+008|08:53:10|route|observation_end|B|no new records
+009|09:05:00|route|transfer|queued|coordinator review
+
+footer_count=9
+footer_comment=Preserve export bytes until coordinator confirms reader.
